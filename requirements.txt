@@ -1,0 +1,7 @@
+streamlit
+faster-whisper
+pyannote.audio
+torch
+av
+numpy
+soundfile
