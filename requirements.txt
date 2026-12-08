@@ -2,6 +2,6 @@ streamlit
 faster-whisper
 pyannote.audio
 torch
-av
+av==18.1.1
 numpy
 soundfile
